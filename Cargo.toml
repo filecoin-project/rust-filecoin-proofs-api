@@ -13,7 +13,7 @@ readme = "README.md"
 [dependencies]
 anyhow = "1.0.26"
 bincode = "1.1.2"
-blstrs = "0.7"
+blstrs = "0.8"
 lazy_static = "1.2"
 serde = "1.0.104"
 filecoin-proofs-v1 = { package = "filecoin-proofs", version = "~19.1.0", default-features = false }
